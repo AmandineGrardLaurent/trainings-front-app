@@ -59,13 +59,19 @@ git pull origin angular_avanced
 npm i
 ```
 
-3. **Lancer le back-end JSON**
+3. **Lancer le back-end JSON pour Order**
 
 ```bash
 npx json-server --watch db.json --port 3000
 ```
 
-3. **Lancer l'application Angular**
+4. **Lancer le back-end Spring pour User et Training**
+
+```bash
+./mvnw spring-boot:run
+```
+
+5. **Lancer l'application Angular**
 
 ```bash
 ng serve

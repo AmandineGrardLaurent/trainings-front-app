@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { environment } from '../../../environments/environment';
+import { environmentSpring } from '../../../environments/environment';
 import { UserModel } from '../../models/user/user.model';
 import { map } from 'rxjs/operators';
 
@@ -21,18 +21,18 @@ export class ApiUserService {
   // Fetches the complete list of users from the API
   // returns Observable containing an array of userModel
   public getUsers() {
-    return this.http.get<UserModel[]>(`${environment.apiUrl}/users`);
+    return this.http.get<UserModel[]>(`${environmentSpring.apiUrl}/users`);
   }
 
   // Fetches a single user by its unique identifier
   public getUserById(id: number) {
-    return this.http.get<UserModel>(`${environment.apiUrl}/users/${id}`);
+    return this.http.get<UserModel>(`${environmentSpring.apiUrl}/users/${id}`);
   }
 
   // Fetches users matching a given email address
   // The email is converted to lowercase to ensure consistency
   public getUserByEmail(email: string) {
-    return this.http.get<UserModel[]>(`${environment.apiUrl}/users?email=${email.toLowerCase()}`);
+    return this.http.get<UserModel[]>(`${environmentSpring.apiUrl}/users?email=${email.toLowerCase()}`);
   }
 
   // Creates a new user in the database
@@ -43,19 +43,19 @@ export class ApiUserService {
       status: ['USER'],
       id: (Math.floor(Math.random() * (1000000 - 1 + 1)) + 1).toString(),
     };
-    return this.http.post<UserModel>(`${environment.apiUrl}/users`, userNotAdmin);
+    return this.http.post<UserModel>(`${environmentSpring.apiUrl}/users`, userNotAdmin);
   }
 
   // Retrieves all users with ADMIN status
   public getAdmins() {
     return this.http
-      .get<UserModel[]>(`${environment.apiUrl}/users`)
+      .get<UserModel[]>(`${environmentSpring.apiUrl}/users`)
       .pipe(map((users) => users.filter((user) => user.status?.includes('ADMIN'))));
   }
 
   // Deletes a user by its ID
   public deleteUser(id: number) {
     console.log(id);
-    return this.http.delete(`${environment.apiUrl}/users/${id}`);
+    return this.http.delete(`${environmentSpring.apiUrl}/users/${id}`);
   }
 }

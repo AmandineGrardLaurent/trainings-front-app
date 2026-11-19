@@ -1,6 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { TrainingModel } from '../../models/training/training.model';
+import { environmentSpring } from '../../../environments/environment';
 import { environment } from '../../../environments/environment';
 
 /**
@@ -19,19 +20,19 @@ export class ApiTrainingService {
   // Retrieves the list of all trainings.
   // returns Observable containing an array of TrainingModel
   public getTrainings() {
-    return this.http.get<TrainingModel[]>(`${environment.apiUrl}/trainings`);
+    return this.http.get<TrainingModel[]>(`${environmentSpring.apiUrl}/trainings`);
   }
 
   // Retrieves a single training by its identifier.
   // returns Observable containing the requested TrainingModel
   public getTrainingById(id: number) {
-    return this.http.get<TrainingModel>(`${environment.apiUrl}/trainings/${id}`);
+    return this.http.get<TrainingModel>(`${environmentSpring.apiUrl}/trainings/${id}`);
   }
 
   // Deletes a training by its identifier.
   // returns Observable representing the delete operation
   public deleteTraining(id: number) {
-    return this.http.delete(`${environment.apiUrl}/trainings/${id}`);
+    return this.http.delete(`${environmentSpring.apiUrl}/trainings/${id}`);
   }
 
   // Creates a new training in the backend.
@@ -40,11 +41,11 @@ export class ApiTrainingService {
       ...trainingForm,
       quantity: 1,
     };
-    return this.http.post<TrainingModel>(`${environment.apiUrl}/trainings`, training);
+    return this.http.post<TrainingModel>(`${environmentSpring.apiUrl}/trainings`, training);
   }
 
   // Updates an existing training by its identifier.
   public updateTraining(id: number, trainingForm: Partial<TrainingModel>) {
-    return this.http.patch<TrainingModel>(`${environment.apiUrl}/trainings/${id}`, trainingForm);
+    return this.http.put<TrainingModel>(`${environmentSpring.apiUrl}/trainings/${id}`, trainingForm);
   }
 }

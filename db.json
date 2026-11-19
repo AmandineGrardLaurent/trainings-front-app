@@ -4,7 +4,7 @@
       "id": "2",
       "name": "DotNet ++",
       "description": "Formation DotNet (3 jours)",
-      "price": "1200",
+      "price": "1211",
       "quantity": 1
     },
     {
@@ -351,6 +351,94 @@
         }
       ],
       "totalPrice": 6500
+    },
+    {
+      "id": "fe35",
+      "user": {
+        "id": "3",
+        "name": "Martial",
+        "email": "martial@fms.fr",
+        "password": "$2b$10$WKduD7gcUDmr3kFbNUH0Wucv2YKm7MC6oe5ITYmN8CgT1M8IXM.9K",
+        "status": [
+          "USER"
+        ]
+      },
+      "trainingsList": [
+        {
+          "id": 1,
+          "name": "DotNet +",
+          "description": "Formation DotNet (2 jours)",
+          "price": 1200,
+          "quantity": 2
+        }
+      ],
+      "totalPrice": 2400
+    },
+    {
+      "id": "fc24",
+      "user": {
+        "id": "3",
+        "name": "Martial",
+        "email": "martial@fms.fr",
+        "password": "$2b$10$WKduD7gcUDmr3kFbNUH0Wucv2YKm7MC6oe5ITYmN8CgT1M8IXM.9K",
+        "status": [
+          "USER"
+        ]
+      },
+      "trainingsList": [
+        {
+          "id": 1,
+          "name": "DotNet +",
+          "description": "Formation DotNet (2 jours)",
+          "price": 1200,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 1200
+    },
+    {
+      "id": "3467",
+      "user": {
+        "id": "3",
+        "name": "Martial",
+        "email": "martial@fms.fr",
+        "password": "$2b$10$WKduD7gcUDmr3kFbNUH0Wucv2YKm7MC6oe5ITYmN8CgT1M8IXM.9K",
+        "status": [
+          "USER"
+        ]
+      },
+      "trainingsList": [
+        {
+          "id": 1,
+          "name": "DotNet +",
+          "description": "Formation DotNet (2 jours)",
+          "price": 1200,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 1200
+    },
+    {
+      "id": "9aab",
+      "user": {
+        "id": "3",
+        "name": "Martial",
+        "email": "martial@fms.fr",
+        "password": "$2b$10$WKduD7gcUDmr3kFbNUH0Wucv2YKm7MC6oe5ITYmN8CgT1M8IXM.9K",
+        "status": [
+          "USER"
+        ]
+      },
+      "trainingsList": [
+        {
+          "id": 1,
+          "name": "DotNet +",
+          "description": "Formation DotNet (2 jours)",
+          "price": 1400,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 1400
     }
   ]
 }
